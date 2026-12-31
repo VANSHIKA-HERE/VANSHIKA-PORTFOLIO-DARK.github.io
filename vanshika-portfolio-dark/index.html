@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vanshika Batham, software developer</title>
+<meta name="description" content="Vanshika Batham is a final-year computer science student and software developer with ten years on stage.">
+<link rel="icon" href="img/avatar-dark.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Geist:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/karigar.css">
+<link rel="stylesheet" href="css/dark.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to my work</a>
+
+<nav aria-label="Main">
+  <a class="home" href="#home"><img src="img/avatar-dark.webp" alt="" width="40" height="40">Vanshika Batham</a>
+  <div class="links">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#beyond">Beyond code</a>
+    <button type="button" data-resume>Résumé</button>
+  </div>
+  <button type="button" id="menu-btn" aria-controls="menu" aria-expanded="false" aria-label="Open menu"></button>
+</nav>
+
+<div id="menu">
+  <div class="menu-links">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#beyond">Beyond code</a>
+    <button type="button" data-resume>Résumé</button>
+  </div>
+  <div class="actions">
+    <a class="btn" href="#work">See my work</a>
+    <a class="ico" href="https://github.com/VANSHIKA-HERE" target="_blank" rel="noopener" aria-label="GitHub"><i data-icon="ui-github"></i></a>
+    <a class="ico" href="https://linkedin.com/in/vanshikabatham" target="_blank" rel="noopener" aria-label="LinkedIn"><i data-icon="ui-linkedin"></i></a>
+    <a class="ico" href="mailto:bathamvanshika5@gmail.com" aria-label="Email"><i data-icon="ui-mail"></i></a>
+  </div>
+</div>
+
+<main>
+<section class="hero" id="home">
+  <img class="scene" src="img/hero-dark.webp" alt="Illustration of Vanshika from behind, holding a laptop on a dark stage and facing the empty seats under one spotlight" fetchpriority="high">
+  <img class="scene lit" src="img/hero-dark-lit.webp" alt="" aria-hidden="true">
+  <div class="hero-text">
+    <h1><span>Hi, I am</span> Vanshika</h1>
+    <p class="sub">I write code, create chaos, tell stories and occasionally steal the spotlight.</p>
+    <div class="actions">
+      <a class="btn" href="#work">See my work</a>
+      <a class="ico" href="https://github.com/VANSHIKA-HERE" target="_blank" rel="noopener" aria-label="GitHub"><i data-icon="ui-github"></i></a>
+      <a class="ico" href="https://linkedin.com/in/vanshikabatham" target="_blank" rel="noopener" aria-label="LinkedIn"><i data-icon="ui-linkedin"></i></a>
+      <a class="ico" href="mailto:bathamvanshika5@gmail.com" aria-label="Email"><i data-icon="ui-mail"></i></a>
+    </div>
+    <p class="short">Computer science, final year. Ten years of theatre.</p>
+  </div>
+  <dl>
+    <div><dt>Studying</dt><dd>Computer science, final year</dd></div>
+    <div><dt>Latest build</dt><dd>Karigar, IEEE TechSangam 2025</dd></div>
+    <div><dt>On stage</dt><dd>Ten years of theatre</dd></div>
+  </dl>
+</section>
+
+<section class="about" id="about">
+  <p>Some people choose one thing. I somehow ended up choosing <b>technology</b>, <b>theatre</b>, <b>storytelling</b>, <b>management</b> and <b>a microphone</b>.</p>
+</section>
+
+<section class="work white" id="work">
+  <div class="wrap">
+    <h2 class="rv">Things I’ve built.</h2>
+    <div class="copy rv">
+      <h3>Karigar</h3>
+      <p>A local services booking platform that connects customers with electricians, plumbers and carpenters. I built the frontend and the responsive interfaces.</p>
+    </div>
+    <div class="flow" id="flow" role="group" aria-label="Karigar app screens">
+      <button type="button" data-a="signup" data-b="role" aria-pressed="false">Registration</button>
+      <button type="button" data-a="login" data-b="services" aria-pressed="false">Login</button>
+      <button type="button" class="first" data-a="services" data-b="plumbing" aria-pressed="true">Service discovery</button>
+      <button type="button" data-a="role" data-b="services" aria-pressed="false">Two experiences</button>
+    </div>
+    <p class="tech">Next.js, React, TypeScript, Tailwind CSS, Node.js, Express and MongoDB. Hackathon prototype, IEEE TechSangam 2025.</p>
+    <a class="btn ink" href="https://github.com/VANSHIKA-HERE/karigar" target="_blank" rel="noopener">View the code</a>
+    <div class="panel rv" id="panel">
+      <div class="phone big" data-screen="services"></div>
+      <div class="phone small" data-screen="plumbing"></div>
+    </div>
+  </div>
+</section>
+
+<section class="beyond" id="beyond">
+  <h2 class="rv">Beyond the code.</h2>
+  <div class="stage" id="stage">
+    <div class="beam" aria-hidden="true"></div>
+    <ul>
+      <li><button type="button"><img src="img/theatre.webp" alt="" loading="lazy" width="660" height="1288"><strong>Theatre artist</strong><span>Ten years on stage, from acting to understanding an audience.</span></button></li>
+      <li><button type="button"><img src="img/creator.webp" alt="" loading="lazy" width="614" height="1200"><strong>Content creator</strong><span>Everyday thoughts turned into videos on Arey yaaar Vanshika.</span></button></li>
+      <li class="on"><button type="button"><img src="img/anchor.webp" alt="" loading="lazy" width="622" height="1248"><strong>Anchor and speaker</strong><span>Comfortable with the microphone, the crowd and the unexpected.</span></button></li>
+      <li><button type="button"><img src="img/dancer.webp" alt="" loading="lazy" width="656" height="1328"><strong>Dancer</strong><span>Because apparently sitting still was never an option.</span></button></li>
+      <li><button type="button"><img src="img/poet.webp" alt="" loading="lazy" width="574" height="1216"><strong>Poet and writer</strong><span>A mind full of thoughts, a notebook full of words.</span></button></li>
+    </ul>
+  </div>
+  <div class="turn">
+    <button type="button" class="ico" id="prev" aria-label="Previous role"><i data-icon="ui-prev"></i></button>
+    <span id="count" aria-live="polite">3 of 5</span>
+    <button type="button" class="ico" id="next" aria-label="Next role"><i data-icon="ui-next"></i></button>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <div class="wrap">
+    <h2 class="rv">What I work with.</h2>
+    <ul class="wall" id="wall"></ul>
+  </div>
+  <div class="wall-spot" aria-hidden="true"></div>
+</section>
+
+<section class="leadership white" id="leadership">
+  <div class="wrap">
+    <h2 class="rv">Leadership, discipline and management.</h2>
+    <div class="cards">
+      <article class="rv"><div class="vis"><img class="v1" src="img/council.webp" alt="Megaphone with a blue ribbon rosette" loading="lazy" width="862" height="1054"></div><div><h3>Student Council</h3><p>Student engagement, coordination and campus activities.</p></div></article>
+      <article class="rv"><div class="vis"><img class="v2" src="img/ncc.webp" alt="Folded khaki uniform, maroon beret and black boots" loading="lazy" width="1134" height="820"></div><div><h3>NCC</h3><p>Discipline, teamwork and responsibility.</p></div></article>
+      <article class="rv"><div class="vis"><img class="v3" src="img/event.webp" alt="Clipboard, walkie-talkie and event pass" loading="lazy" width="826" height="952"></div><div><h3>Event management</h3><p>Coordination, participant management and communication.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <img class="scene" src="img/ghost.webp" alt="" loading="lazy">
+  <button type="button" id="lamp" aria-label="Stage lamp" aria-pressed="true"></button>
+  <div class="wrap">
+    <h2>Let’s make <br class="wide">something happen.</h2>
+    <p>An idea, a project, an event, or just something interesting to talk about. I’ll leave the light on.</p>
+    <a class="btn mail" href="mailto:bathamvanshika5@gmail.com"><i data-icon="ui-mail"></i>Email me</a>
+    <ul class="elsewhere" aria-label="Find me elsewhere">
+      <li><a href="https://linkedin.com/in/vanshikabatham" target="_blank" rel="noopener"><i class="badge" data-icon="ui-linkedin"></i>LinkedIn</a></li>
+      <li><a href="https://github.com/VANSHIKA-HERE" target="_blank" rel="noopener"><i class="badge" data-icon="ui-github"></i>GitHub</a></li>
+      <li><a href="https://www.youtube.com/results?search_query=Arey+yaaar+Vanshika" target="_blank" rel="noopener"><i class="badge" data-icon="ui-youtube"></i>YouTube</a></li>
+    </ul>
+    <footer>A little code, a little chaos, and a whole lot of heart.</footer>
+  </div>
+</section>
+</main>
+
+<div id="note" role="status"></div>
+<script src="js/icons.js"></script>
+<script src="js/karigar.js"></script>
+<script src="js/skills.js"></script>
+<script src="js/common.js"></script>
+<script src="js/dark.js"></script>
+<script src="js/vendor/motion.js"></script>
+<script src="js/motion.js"></script>
+<script src="js/dark-motion.js"></script>
+</body>
+</html>
